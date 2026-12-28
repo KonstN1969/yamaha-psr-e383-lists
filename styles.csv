@@ -1,0 +1,261 @@
+num,category_ru,name,description_ru
+001,POP,80sGtPop,поп 80-х с гитарой
+002,POP,20sElcPp,электропоп 2020-х
+003,POP,20sUrban,урбан 2020-х (хип-хоп/R&B)
+004,POP,20sDnPp1,"танцевальный поп 2020-х, вариант 1"
+005,POP,20sDvaPp,«дивский» поп 2020-х
+006,POP,20sSynPp,синти-поп 2020-х
+007,POP,20sDnPp,"танцевальный поп 2020-х (вероятно, вариант 2)"
+008,POP,20sDnPp3,"танцевальный поп 2020-х, вариант 3"
+009,POP,80sDvaPp,«дивский» поп 80-х
+010,POP,D Mall Pop,"танцевальный поп (вероятно, Dance Mall Pop)"
+011,POP,DivaPop,поп-«дива»
+012,POP,8BtModrn,современный восьмидольный бит
+013,POP,Cool8Bt,прохладный восьмидольный бит
+014,POP,Happy8Bt,весёлый восьмидольный бит
+015,POP,Shake8Bt,танцевальный «качёвый» восьмидольный бит
+016,POP,BoyBndPp,поп бойз-бэндов
+017,POP,SweetPop,сладкий (лирический) поп
+018,POP,60sGtPop,гитарный поп 60-х
+019,POP,8BtAdria,восьмидольный бит с адриатическим (балканско-итальянским) колоритом
+020,POP,60s8Beat,восьмидольный бит 60-х
+021,POP,8Beat,базовый восьмидольный бит (основа поп-аккомпанемента)
+022,POP,OffBeat,акцент на слабую долю (офф-бит)
+023,POP,16Beat,бит на шестнадцатых
+024,POP,DancePop,танцевальный поп
+025,POP,CinemaPp,кинематографичный поп
+026,BALLAD,PopShfl,поп-шафл
+027,BALLAD,GtrPop,гитарный поп
+028,BALLAD,16BitUp,энергичный (uptempo) бит на шестнадцатых
+029,BALLAD,KoolShf1,"«кул»-шафл, вариант 1"
+030,BALLAD,6/8 Chart Ballad,баллада в размере 6/8
+031,BALLAD,Unplugged Ballad,"«акустическая» баллада, без электроники"
+032,BALLAD,70s Glam Piano,глэм-фортепиано 70-х
+033,BALLAD,Organ Ballad,баллада с органом
+034,BALLAD,Epic Diva Ballad,«эпическая дивская» баллада
+035,BALLAD,Pop Ballad,поп-баллада
+036,BALLAD,16Beat Ballad,баллада на 16-х
+037,BALLAD,Piano Ballad,фортепианная баллада
+038,BALLAD,Love Song,лирическая песня
+039,BALLAD,6/8 Modern Ep,современная электропианная баллада 6/8
+040,JAZZ & R&B,Big Band Fast,быстрый биг-бэнд
+041,JAZZ & R&B,Big Band Medium,биг-бэнд в среднем темпе
+042,JAZZ & R&B,Big Band Ballad,биг-бэнд-баллада
+043,JAZZ & R&B,Big Band Shuffle,биг-бэнд-шафл
+044,JAZZ & R&B,Acoustic Jazz,акустический джаз
+045,JAZZ & R&B,Blue Jazz,«блюзовый» джаз
+046,JAZZ & R&B,Acid Jazz,эйсид-джаз
+047,JAZZ & R&B,Jazz Club,клубный джаз
+048,JAZZ & R&B,Swing 1,"свинг, вариант 1"
+049,JAZZ & R&B,Swing 2,"свинг, вариант 2"
+050,JAZZ & R&B,Orchestra Swing,оркестровый свинг
+051,JAZZ & R&B,Five/Four,размер 5/4
+052,JAZZ & R&B,Jazz Ballad,джаз-баллада
+053,JAZZ & R&B,Dixieland,диксиленд
+054,JAZZ & R&B,Ragtime,рэгтайм
+055,JAZZ & R&B,Afro Cuban,афро-кубинский
+056,JAZZ & R&B,Charleston,чарльстон
+057,JAZZ & R&B,Blues Rock,блюз-рок
+058,JAZZ & R&B,UK Soul,британский соул
+059,JAZZ & R&B,Just R&B Soul,соул-ритм-энд-блюз
+060,JAZZ & R&B,Detroit Pop,«детройтское» соул-звучание (мотаун)
+061,JAZZ & R&B,60s Rock & Roll,рок-н-ролл 60-х
+062,JAZZ & R&B,6/8 Soul,соул в размере 6/8
+063,JAZZ & R&B,Croco Twist,твист
+064,JAZZ & R&B,Rock & Roll Combo,рок-н-ролл «комбо»
+065,JAZZ & R&B,Boogie,буги-вуги
+066,JAZZ & R&B,6/8 Blues,блюз в размере 6/8
+067,JAZZ & R&B,Worship Acoustic 1,"госпел, акустика 1"
+068,JAZZ & R&B,Worship Acoustic 2,"госпел, акустика 2"
+069,JAZZ & R&B,Worship Rock,госпел-рок
+070,JAZZ & R&B,Worship Rock Ballad,госпел-рок-баллада
+071,ROCK,Brit Pop Rock,брит-поп-рок
+072,ROCK,Grunge Rock,гранж
+073,ROCK,90s UK Rock,британский рок 90-х
+074,ROCK,UK Soft Rock,мягкий брит-рок
+075,ROCK,90s Indie Rock,инди-рок 90-х
+076,ROCK,Contemporary Rock,современный рок
+077,ROCK,Stadium Rock,«стадионный» рок
+078,ROCK,70s Rock,рок 70-х
+079,ROCK,Hard Rock 1,хард-рок 1
+080,ROCK,Folkrock,фолк-рок
+081,ROCK,60s Rock,рок 60-х
+082,ROCK,Hard Rock 2,хард-рок 2
+083,ROCK,Rock Shuffle,рок-шафл
+084,ROCK,8Beatt Rock,восьмидольный рок
+085,ROCK,Orchestra Rock Ballad,оркестровая рок-баллада
+086,ROCK,6/8 Slow Rock,медленный рок в размере 6/8
+087,ENTERTAINMENT,Slow Waltz,медленный вальс
+088,ENTERTAINMENT,Viennese Waltz,венский вальс
+089,ENTERTAINMENT,English Waltz,английский (бальный) вальс
+090,ENTERTAINMENT,Ethereal Movie,"«эфирный», кинематографичный фон"
+091,ENTERTAINMENT,Slowfox,медленный фокстрот
+092,ENTERTAINMENT,Foxtrot,фокстрот
+093,ENTERTAINMENT,Quickstep,квикстеп
+094,ENTERTAINMENT,Tango,танго
+095,ENTERTAINMENT,Pasodoble,пасодобль
+096,ENTERTAINMENT,Samba,самба
+097,ENTERTAINMENT,Cha Cha Cha,ча-ча-ча
+098,ENTERTAINMENT,Rumba,румба
+099,ENTERTAINMENT,Jive,джайв
+100,ENTERTAINMENT,US March,американский марш
+101,ENTERTAINMENT,6/8 March,марш в размере 6/8
+102,ENTERTAINMENT,German March,немецкий марш
+103,ENTERTAINMENT,Polka Pop,поп-полька
+104,ENTERTAINMENT,Oberkrainer Polka,оберкрайнер-полька (словенский танец)
+105,ENTERTAINMENT,Tarantella,тарантелла
+106,ENTERTAINMENT,Showtune,номер из мюзикла
+107,ENTERTAINMENT,Christmas Swing,рождественский свинг
+108,ENTERTAINMENT,Christmas Waltz,рождественский вальс
+109,ENTERTAINMENT,Italian Waltz,итальянский вальс
+110,ENTERTAINMENT,Vals Mexicano,мексиканский вальс
+111,ENTERTAINMENT,Swing Waltz,свинг-вальс
+112,ENTERTAINMENT,Jazz Waltz,джазовый вальс
+113,ENTERTAINMENT,Country Waltz,кантри-вальс
+114,ENTERTAINMENT,Oberkrainer Walzer,оберкрайнерский вальс
+115,ENTERTAINMENT,Musette,мусет (французский уличный вальс)
+116,ENTERTAINMENT,Learning 2/4,учебный ритм 2/4
+117,ENTERTAINMENT,Learning 4/4,учебный ритм 4/4
+118,ENTERTAINMENT,Learning 6/8,учебный ритм 6/8
+119,LATIN,Brazilian Samba,бразильская самба
+120,LATIN,Brazilian Bossa,бразильская босса
+121,LATIN,Bossa Nova,босса-нова
+122,LATIN,Pop Bossa,поп-босса
+123,LATIN,Forro,форро (бразильский северо-восток)
+124,LATIN,Sertanejo 1,"бразильский сертанежу, вариант 1"
+125,LATIN,Sertanejo 2,"бразильский сертанежу, вариант 2"
+126,LATIN,Baião,байан (бразильский ритм)
+127,LATIN,Tango Argentino,аргентинское танго
+128,LATIN,Cumbia Peruana,перуанская кумбия
+129,LATIN,Cumbia Colombiana,колумбийская кумбия
+130,LATIN,Vallenato,вальенато (Колумбия)
+131,LATIN,Joropo,хоропо (Венесуэла)
+132,LATIN,Parranda,парранда (пуэрториканская)
+133,LATIN,Bachata,бачата
+134,LATIN,Cuban Son,кубинский сон
+135,LATIN,Guajira,гуахира (кубинская)
+136,LATIN,Merengue,меренге
+137,LATIN,Reggaeton,реггетон
+138,LATIN,Reggaeton Pop,поп-реггетон
+139,LATIN,Reggaeton Slow Jam,медленный реггетон
+140,LATIN,Tijuana,«тихуана» (мексиканский стиль)
+141,LATIN,Pasito Duranguense,мексиканский жанр из штата Дуранго (в PDF читалось и как «Duranguense»)
+142,LATIN,Cumbia Grupera,кумбия «групера»
+143,LATIN,Balada Banda,баллада «банда» (мекс.)
+144,LATIN,Mexican Mambo,мексиканское мамбо
+145,LATIN,Disco Latin,латин-диско
+146,LATIN,Mambo,мамбо
+147,LATIN,Salsa,сальса
+148,LATIN,Beguine,бегина
+149,LATIN,Guitar Rumba,гитарная румба
+150,LATIN,Rumba Island,«островная» румба
+151,LATIN,Reggae,регги
+152,WORLD 1,Country Pop,кантри-поп
+153,WORLD 1,Country Swing,кантри-шафл
+154,WORLD 1,Country 2/4,кантри в размере 2/4
+155,WORLD 1,Bluegrass,блюграсс
+156,WORLD 1,Hawaiian,гавайская музыка
+157,WORLD 1,Celtic Dance,кельтский танец
+158,WORLD 1,Scottish Reel,шотландский рил
+159,WORLD 1,4/4Stnd,универсальный ориентальный ритм 4/4 (арабский «стандарт»)
+160,WORLD 1,Rumba 2/4,румба в размере 2/4
+161,WORLD 1,Saeidy,египетский народный ритм
+162,WORLD 1,Wehda Saghira,арабский ритм «вахда сагира»
+163,WORLD 1,Iranian Elec,иранский современный
+164,WORLD 1,Emarati,эмирати — музыка ОАЭ
+165,WORLD 1,HiLife3,"африканский хайлайф, вариант 3"
+166,WORLD 1,AfroBt1,"афробит, вариант 1"
+167,WORLD 1,PrtyJuJu,вечеринка в стиле «джуджу» (нигерийский жанр)
+168,WORLD 1,AfGsplR9,африканский госпел (сокращение R9 точно не расшифровывается)
+169,WORLD 1,Hilife1,"африканский хайлайф, вариант 1"
+170,WORLD 1,AfGospel,африканский госпел
+171,WORLD 1,Makossa,макосса — камерунский танцевальный жанр
+172,WORLD 1,MdrnAfBt,современный афробит
+173,WORLD 1,HighLife2,"африканский хайлайф, вариант 2"
+174,WORLD 1,IgboHighLife,хайлайф народа игбо (Нигерия)
+175,WORLD 1,Soca,сока (соци) — танцевальный жанр Тринидада и Тобаго
+176,WORLD 1,OrganHighLife,хайлайф с органной партией
+177,WORLD 1,Azonto,азонто — ганский танцевальный жанр
+178,WORLD 1,Lingala,лингала — конголезская танцевальная музыка
+179,WORLD 1,AfroBeat2,"афробит, вариант 2"
+180,WORLD 1,Gospel Kwaito,госпел-квейто — южноафриканский сплав госпела и квейто
+181,WORLD 1,African Rumba,африканская румба (в основе — конголезский сукос)
+182,WORLD 1,Benga,бенга — кенийский танцевальный жанр
+183,WORLD 1,Maskandi,масканди — зулусский народный жанр (ЮАР)
+184,WORLD 1,Gqom,гком — южноафриканский клубный жанр
+185,WORLD 1,Itende,итенде — южноафриканский народный жанр
+186,WORLD 2,Indian Pop,индийский поп
+187,WORLD 2,Bhangra,бхангра (панджабский танцевальный)
+188,WORLD 2,Bhajan,бхаджан (индийская духовная)
+189,WORLD 2,Bolly Mix,болливуд-микс
+190,WORLD 2,Tamil,тамильский стиль
+191,WORLD 2,Kerala,стиль штата Керала
+192,WORLD 2,Goan Pop,гоанский поп
+193,WORLD 2,Rajasthan,раджастхан
+194,WORLD 2,Dandiya,дандия (гуджаратский танец)
+195,WORLD 2,Qawwali,каввали (суфийское пение)
+196,WORLD 2,Folk Hills,«холмистый» фолк
+197,WORLD 2,Modern Dangdut 1,современный дангдут (Индонезия)
+198,WORLD 2,Keroncong,крончонг (индонезийский)
+199,WORLD 2,Modern Dangdut 2,"современный дангдут, вариант 2"
+200,WORLD 2,Dangdut Umum,«общий» дангдут
+201,WORLD 2,Dangdut Slow Legend,медленный классический дангдут
+202,WORLD 2,Dangdut 3/4,дангдут в размере 3/4
+203,WORLD 2,Koplo Rampak,копло-рампак (яванское ответвление дангдута)
+204,WORLD 2,Langgam Modern,современный ланггам
+205,WORLD 2,Dangdut Jawa,яванский дангдут
+206,WORLD 2,Congdut,конгдут
+207,WORLD 2,Koplo Jaranan,копло-джаранан
+208,WORLD 2,Dangdut Slow Koplo,медленный копло
+209,WORLD 2,Dangdut Rock,рок-дангдут
+210,WORLD 2,Dangdut Manual,«ручной» дангдут
+211,WORLD 2,Jaipong Jawa Slow,медленный яванский джайпонг
+212,WORLD 2,Vietnamese Pop Ballad,вьетнамская поп-баллада
+213,WORLD 2,Vietnamese 6/8 Ballad,вьетнамская баллада 6/8
+214,WORLD 2,Vietnamese Guitar Ballad,вьетнамская гитарная баллада
+215,WORLD 2,Vietnamese 16Beat Ballad,вьетнамская баллада на 16-х
+216,WORLD 2,Vietnamese Slow Ballad,вьетнамская медленная баллада
+217,WORLD 2,Vietnamese Latin Pop,вьетнамский латин-поп
+218,WORLD 2,Xi Qing Luo,китайская песня «Си цин ло»
+219,WORLD 2,Gu Jing Ju Jie Zou,китайская пьеса «Гу цзин цзюй цзе цзоу»
+220,WORLD 2,Yi Zu Min Ge,народная песня народа и (Китай)
+221,DANCE,20s Disco Pop,диско-поп в духе «двадцатых»
+222,DANCE,20s Disco,диско «двадцатых»
+223,DANCE,Sky Pop,воздушный поп
+224,DANCE,DJ Mix 2019,диджей-микс 2019 года
+225,DANCE,DJ Mix 2017,диджей-микс 2017 года
+226,DANCE,Agag Beat,барабанный бит (имя по PDF; на панели может отобразиться иначе)
+227,DANCE,US Hip Hop,американский хип-хоп
+228,DANCE,Hip Hop Light,лёгкий хип-хоп
+229,DANCE,Retro Club,ретро-клуб
+230,DANCE,Club Beat,клубный бит
+231,DANCE,Electronica,электроника
+232,DANCE,Funky House,фанковый хаус
+233,DANCE,Mellow Hip Hop,мягкий хип-хоп
+234,DANCE,Chillout,чилаут
+235,DANCE,Euro Trance,европейский транс
+236,DANCE,Ibiza,«Ибица» (клубный)
+237,DANCE,Swing House,свинг-хаус
+238,DANCE,Clubdance,клубный танец
+239,DANCE,Club Latin,клубная латина
+240,DANCE (продолжение),Garage 1,гараж-хаус 1
+241,DANCE (продолжение),Garage 2,гараж-хаус 2
+242,DANCE (продолжение),Techno Party,техно
+243,DANCE (продолжение),UK Pop,брит-поп (танц.)
+244,DANCE (продолжение),Hip Hop Groove,хип-хоп
+245,DANCE (продолжение),Hip Shuffle,хип-шафл
+246,DANCE (продолжение),Hip Hop Pop,хип-хоп-поп
+247,DANCE (продолжение),Modern Disco,современное диско
+248,DANCE (продолжение),70s Disco,диско 70-х
+249,DANCE (продолжение),Latin Disco,латин-диско (танц.)
+250,DANCE (продолжение),Saturday Night,«субботний вечер»
+251,DANCE (продолжение),Disco Hands,диско с «хлопками»
+252,PIANIST,Stride,страйд (фортепиано без ударных)
+253,PIANIST,Piano Swing,джазовое фортепиано
+254,PIANIST,Piano Boogie,буги на рояле
+255,PIANIST,Arpeggio,арпеджио
+256,PIANIST,Slow Rock,медленный рок
+257,PIANIST,8Beat Piano Ballad,баллада с фортепиано
+258,PIANIST,Habanera,хабанера
+259,PIANIST,6/8 Piano March,марш 6/8
+260,PIANIST,Piano Waltz,фортепианный вальс
